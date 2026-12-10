@@ -1,0 +1,41 @@
+arquivo,emitente,cnpj,numero,data,total,itens,origem,alertas,status
+doc_000_nf.txt,Mercado Boa Compra,59.083.016/0001-58,54811.0,2026-02-05,275.75,3,rules,,ok
+doc_001_recibo.txt,Mercado Boa Compra,39.099.603/0001-28,6106.0,2026-10-13,167.5,2,rules,,ok
+doc_002_cupom.txt,Mercado Boa Compra,94.821.993/0001-06,48811.0,2026-02-19,142.17,2,rules,total_divergente,revisar
+doc_003_texto.txt,,86.579.754/0001-00,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total;cnpj_invalido,revisar
+doc_004_nf.txt,Café & Cia Atacado,57.491.186/0001-46,21622.0,2026-06-25,295.2,2,rules,,ok
+doc_005_recibo.txt,Limpeza Total ME,55.979.711/0001-41,35382.0,2026-08-31,77.15,2,rules,,ok
+doc_006_cupom.txt,Café & Cia Atacado,46.507.529/0001-05,15348.0,2026-09-10,75.0,1,rules,,ok
+doc_007_texto.txt,,23.667.127/0001-64,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_008_nf.txt,Limpeza Total ME,63.212.233/0001-78,1582.0,2026-09-06,397.75,3,rules,,ok
+doc_009_recibo.txt,Gráfica Rápida Express,85.995.289/0001-89,85848.0,2026-01-28,136.9,2,rules,,ok
+doc_010_cupom.txt,Tech Cabos e Cia,13.721.590/0001-00,13420.0,2026-01-01,379.35,4,rules,cnpj_invalido,revisar
+doc_011_texto.txt,,59.013.962/0001-28,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_012_nf.txt,Café & Cia Atacado,74.121.547/0001-81,90710.0,2026-03-24,200.41,3,rules,total_divergente,revisar
+doc_013_recibo.txt,Mercado Boa Compra,48.525.388/0001-70,65890.0,2026-06-18,378.2,3,rules,,ok
+doc_014_cupom.txt,Tech Cabos e Cia,38.750.047/0001-45,33971.0,2026-04-10,149.5,2,rules,,ok
+doc_015_texto.txt,,75.513.137/0001-49,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_016_nf.txt,Café & Cia Atacado,51.163.726/0001-86,83342.0,2026-06-20,339.4,2,rules,,ok
+doc_017_recibo.txt,Gráfica Rápida Express,12.220.297/0001-00,85965.0,2026-03-16,142.32,1,rules,cnpj_invalido;total_divergente,revisar
+doc_018_cupom.txt,Mercado Boa Compra,82.633.043/0001-79,38400.0,2026-09-14,165.65,3,rules,,ok
+doc_019_texto.txt,,48.620.579/0001-11,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_020_nf.txt,Café & Cia Atacado,29.022.279/0001-96,95053.0,2026-03-03,282.4,2,rules,,ok
+doc_021_recibo.txt,Café & Cia Atacado,18.033.401/0001-03,66548.0,2026-08-20,210.0,1,rules,,ok
+doc_022_cupom.txt,Limpeza Total ME,98.983.478/0001-83,69899.0,2026-09-02,98.73,1,rules,total_divergente,revisar
+doc_023_texto.txt,,83.726.167/0001-61,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_024_nf.txt,Mercado Boa Compra,25.242.731/0001-00,52201.0,2026-09-07,132.5,2,rules,cnpj_invalido,revisar
+doc_025_recibo.txt,Gráfica Rápida Express,56.355.150/0001-72,44300.0,2026-10-11,228.5,2,rules,,ok
+doc_026_cupom.txt,Mercado Boa Compra,13.114.402/0001-69,35448.0,2026-03-08,566.45,4,rules,,ok
+doc_027_texto.txt,,62.889.751/0001-68,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_028_nf.txt,Mercado Boa Compra,41.931.417/0001-55,1514.0,2026-06-23,111.25,2,rules,,ok
+doc_029_recibo.txt,Distribuidora Sol Nascente,02.344.834/0001-40,58418.0,2026-09-14,401.2,4,rules,,ok
+doc_030_cupom.txt,Papelaria Alfa Ltda,00.883.873/0001-90,58597.0,2026-02-24,185.4,2,rules,,ok
+doc_031_texto.txt,,78.684.335/0001-00,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total;cnpj_invalido,revisar
+doc_032_nf.txt,Papelaria Alfa Ltda,14.620.168/0001-04,87890.0,2026-05-25,97.12,2,rules,total_divergente,revisar
+doc_033_recibo.txt,Auto Peças Irmãos Silva,47.045.585/0001-20,32041.0,2026-01-18,119.8,1,rules,,ok
+doc_034_cupom.txt,Mercado Boa Compra,74.833.801/0001-74,34626.0,2026-02-15,290.35,3,rules,,ok
+doc_035_texto.txt,,60.443.198/0001-00,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
+doc_036_nf.txt,Gráfica Rápida Express,82.889.093/0001-11,11154.0,2026-01-16,491.9,4,rules,,ok
+doc_037_recibo.txt,Mercado Boa Compra,67.800.837/0001-96,34576.0,2026-01-02,178.01,1,rules,total_divergente,revisar
+doc_038_cupom.txt,Distribuidora Sol Nascente,14.333.776/0001-00,10059.0,2026-09-03,127.6,1,rules,cnpj_invalido,revisar
+doc_039_texto.txt,,09.319.254/0001-41,,,,0,manual,campo_ausente:issuer;campo_ausente:number;campo_ausente:date;campo_ausente:total,revisar
